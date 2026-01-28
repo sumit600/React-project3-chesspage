@@ -2,10 +2,12 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-    <div>
-        <h2>
-            navbar
-        </h2>
+    <div className='flex'>
+        <h2>home</h2>
+        <h2>home</h2>
+        <h2>home</h2>
+        <h2>home</h2>
+
     </div>
   )
 }
